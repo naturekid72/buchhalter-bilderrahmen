@@ -1,5 +1,7 @@
 # Buchhalter für Bilderrahmen
 
+![Gerenderte Ansicht des Halters](vorschau.png)
+
 Ein 3D-gedruckter Halter, der ein Taschenbuch aufrecht und mittig in einem tiefen Bilderrahmen hält. Das Buch wird weder geklebt noch geklemmt und lässt sich jederzeit wieder herausnehmen.
 
 - Ein einziges Druckteil
