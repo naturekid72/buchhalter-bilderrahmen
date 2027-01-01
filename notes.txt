@@ -1,0 +1,8 @@
+Sizes here may be rounded. The STEP files have the exact nominal sizes.
+
+From the build steps for the whole design
+  Rahmen öffnen und ausräumen: Rahmen mit dem Glas nach unten auf ein weiches Tuch legen. Laschen mit dem stumpfen Messer aufbiegen, nicht mit den Fingern. Rückwand, Passepartout und Bild herausnehmen. Glas und Innenleisten drinlassen, denn sie halten die Scheibe.
+  Hohlraum nachmessen: Mit eingelegten Innenleisten messen. Breite und Höhe: mindestens 239 mm. Tiefe vom Glas bis zur Rückwand: mindestens 43 mm. Ist es enger, die Maße im Modell ändern und erst dann drucken.
+
+From the build steps for 1-buchhalter-x1.step
+  Halter drucken: Flach auf dem Rücken, so wie er im Druckbett liegt. Ohne Stützen, 3 Wände, 15 % Füllung. Danach ganz abkühlen lassen. Grate an Schienen und Kante entfernen, damit nichts am Umschlag kratzt.
